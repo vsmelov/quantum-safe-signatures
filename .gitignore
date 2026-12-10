@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tools and editors
+.idea/
+.vscode/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local secrets and environment files (never commit these)
+.env
+.env.*
+*.key
+*.pem
+
+# Foundry / Solidity build output
+out/
+cache/
+broadcast/
+
+# OS files
+.DS_Store
+Thumbs.db
