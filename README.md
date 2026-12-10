@@ -1,7 +1,7 @@
 # Quantum-safe signatures from hash functions
 
 Code for the video series **Proof of Scratch**, which builds a quantum-safe
-digital signature from nothing but hash functions, in six lessons.
+digital signature from nothing but hash functions, in five lessons.
 
 Videos: **Proof of Scratch** on YouTube (the link will be added here when the first video is out).
 
@@ -15,11 +15,10 @@ Videos: **Proof of Scratch** on YouTube (the link will be added here when the fi
 | # | Lesson | Code |
 |---|---|---|
 | 1 | Lamport signature and a vault | [`lesson-1-lamport/`](lesson-1-lamport/) (available) |
-| 2 | Why a Lamport key works only once | coming with the video |
-| 3 | Merkle tree of one-time keys | coming with the video |
-| 4 | Winternitz chains | coming with the video |
-| 5 | The Winternitz checksum | coming with the video |
-| 6 | SLH-DSA (NIST FIPS 205) | coming with the video |
+| 2 | Merkle tree: a thousand one-time keys behind one public key | coming with the video |
+| 3 | Winternitz chains: a smaller signature | coming with the video |
+| 4 | The Winternitz checksum | coming with the video |
+| 5 | SLH-DSA (NIST FIPS 205) | coming with the video |
 
 Each lesson folder is self-contained: enter it and follow its own README.
 
