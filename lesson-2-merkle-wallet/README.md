@@ -1,5 +1,7 @@
 # Lesson 2: the simplest reusable quantum-safe wallet
 
+▶ Video 2: coming soon
+
 > **Educational code, not audited. Do not put real money in it.**
 
 [Lesson 1](../lesson-1-lamport/) locked ether behind **one** Lamport key: it could sign exactly one withdrawal.
@@ -11,8 +13,6 @@ This lesson turns that into a wallet you can use many times:
 - **only `sha256`**: no elliptic curves, so Shor's algorithm has nothing to break.
 
 Anyone can send the transaction (a relayer). Only the owner can make the signature.
-
-Video 2: coming soon.
 
 ## Files
 

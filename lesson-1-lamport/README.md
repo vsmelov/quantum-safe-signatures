@@ -1,5 +1,9 @@
 # Lesson 1: a Lamport signature and a vault
 
+[![Lesson 1 on YouTube](https://img.youtube.com/vi/cl04PMqsh3o/hqdefault.jpg)](https://youtu.be/cl04PMqsh3o)
+
+▶ Watch the video: https://youtu.be/cl04PMqsh3o
+
 A Lamport signature (1979) uses nothing but a hash function. In this lesson we
 build one and use it to lock ether in a smart contract: the vault pays out only
 to whoever shows a valid signature from the owner.
