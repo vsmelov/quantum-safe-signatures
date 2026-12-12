@@ -1,0 +1,3 @@
+[submodule "lesson-2-merkle-wallet/lib/openzeppelin-contracts"]
+	path = lesson-2-merkle-wallet/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts
